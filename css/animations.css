@@ -1,0 +1,71 @@
+/* ============================================================
+   RidwanBiomed — animations.css
+   Scroll animations, transitions, hover effects
+   ============================================================ */
+
+/* ---------- Scroll-into-view animations ----------
+   Elements with [data-animate] start hidden and animate in
+   when animations.js adds the .visible class.               */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 500ms ease-out, transform 500ms ease-out;
+  will-change: opacity, transform;
+}
+
+[data-animate].visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children in card grids: animations.js sets
+   --stagger-delay per child (100ms increments). */
+[data-animate].visible {
+  transition-delay: var(--stagger-delay, 0ms);
+}
+
+/* ---------- Hero load animations ---------- */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-text-col {
+  opacity: 0;
+  animation: heroFadeUp 600ms ease-out 200ms forwards;
+}
+
+.hero-photo-col {
+  opacity: 0;
+  animation: heroFadeIn 800ms ease-out 400ms forwards;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-text-col,
+  .hero-photo-col {
+    opacity: 1;
+    animation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

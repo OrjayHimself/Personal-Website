@@ -1,0 +1,316 @@
+<!--
+  SITE: RidwanBiomed | Ridwanullah Ojewale
+  LIVE: https://orjayhimself.github.io/Personal-Website/
+  GITHUB: https://github.com/OrjayHimself/Personal-Website
+  FORM: Set up at formspree.io — see contact.html for instructions
+  PHOTO: Place ridwan-headshot.jpg in /img/ folder
+  DOMAIN: Purchase ridwanbiomed.com — connect via Settings > Pages > Custom Domain
+-->
+<!DOCTYPE html>
+<html lang="en" class="nav-on-dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Ridwanullah Ojewale">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Ridwanullah Ojewale is a biomedical scientist and clinical research professional with 6+ years of experience in clinical trials and health research across Sub-Saharan Africa.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RidwanBiomed">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="RidwanBiomed | Ridwanullah Ojewale — Biomedical Scientist & Clinical Research Leader">
+  <meta property="og:description" content="Biomedical scientist and clinical research professional with 6+ years managing multinational clinical trials across Sub-Saharan Africa.">
+  <title>RidwanBiomed | Ridwanullah Ojewale — Biomedical Scientist & Clinical Research Leader</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Ridwan<span class="dot">·</span>Biomed</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="newsletter.html">TrialWatch Africa</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Get In Touch</a>
+      <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="newsletter.html">TrialWatch Africa</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="mobile-cta">Get In Touch</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text-col">
+        <p class="hero-label">Biomedical Scientist &amp; Clinical Research Leader</p>
+        <h1 class="hero-headline">Bridging Science,<br>Research &amp;<br>Leadership</h1>
+        <p class="hero-subheadline">Insights, expertise, and resources for scientists and professionals advancing health research in Africa and beyond.</p>
+        <p class="hero-identity">Ridwanullah Ojewale · Xcene Research Africa · Lagos, Nigeria</p>
+        <div class="hero-ctas">
+          <a href="articles.html" class="btn btn-teal">Read My Articles</a>
+          <a href="services.html" class="btn btn-outline-white">Explore Services</a>
+          <a href="newsletter.html" class="btn btn-link-gold">Subscribe to TrialWatch Africa &rarr;</a>
+        </div>
+      </div>
+      <div class="hero-photo-col">
+        <div class="hero-photo-wrap">
+          <!-- Faint hexagonal molecular pattern behind the headshot -->
+          <svg class="hero-photo-pattern" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <polygon points="100,10 140,32 140,76 100,98 60,76 60,32"></polygon>
+            <polygon points="100,102 140,124 140,168 100,190 60,168 60,124"></polygon>
+            <polygon points="18,56 58,78 58,122 18,144 -22,122 -22,78"></polygon>
+            <polygon points="182,56 222,78 222,122 182,144 142,122 142,78"></polygon>
+            <line x1="100" y1="98" x2="100" y2="102"></line>
+            <line x1="60" y1="76" x2="58" y2="78"></line>
+            <line x1="140" y1="76" x2="142" y2="78"></line>
+          </svg>
+          <!-- RIDWAN: Add your headshot here.
+               1. Rename Ridwan_Headshot_Passport.jpeg to ridwan-headshot.jpg
+               2. Place it in the /img/ folder
+               3. Photo appears automatically on all pages -->
+          <img class="hero-headshot" src="img/ridwan-headshot.jpg" alt="Ridwanullah Ojewale"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="headshot-fallback" style="display:none;">
+            <i class="fa-solid fa-user-tie"></i>
+            <span>Add ridwan-headshot.jpg<br>to the /img/ folder</span>
+          </div>
+        </div>
+        <div class="hero-badges">
+          <span class="pill pill-navy">HCPC UK</span>
+          <span class="pill pill-navy">ESCMID</span>
+          <span class="pill pill-navy">MLSCN</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ STATS ROW ============ -->
+  <section class="stats-row">
+    <div class="container">
+      <div class="stats-grid" data-stagger>
+        <div data-animate>
+          <div class="stat-number" data-target="6" data-suffix="+">0</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+        <div data-animate>
+          <div class="stat-number" data-target="11" data-suffix="+">0</div>
+          <div class="stat-label">Clinical Trial Sites Managed</div>
+        </div>
+        <div data-animate>
+          <div class="stat-number" data-target="3" data-suffix="">0</div>
+          <div class="stat-label">Countries of Operation</div>
+        </div>
+        <div data-animate>
+          <div class="stat-number" data-target="2" data-suffix="">0</div>
+          <div class="stat-label">Peer-Reviewed Publications</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT TEASER ============ -->
+  <section class="bg-off-white">
+    <div class="container about-teaser-grid">
+      <div data-animate>
+        <!-- RIDWAN: Add your headshot here.
+             1. Rename Ridwan_Headshot_Passport.jpeg to ridwan-headshot.jpg
+             2. Place it in the /img/ folder
+             3. Photo appears automatically on all pages -->
+        <img class="about-photo" src="img/ridwan-headshot.jpg" alt="Ridwanullah Ojewale"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="about-photo-fallback" style="display:none;">
+          <i class="fa-solid fa-user-tie"></i>
+          <span>Add ridwan-headshot.jpg<br>to the /img/ folder</span>
+        </div>
+      </div>
+      <div data-animate>
+        <span class="section-label">About Ridwanullah</span>
+        <h2 class="about-teaser-heading">Program &amp; Operations Manager.<br>Biomedical Scientist.<br>Clinical Research Professional.</h2>
+        <p class="about-teaser-body">I am a biomedical scientist and clinical research professional with over six years of experience spanning clinical laboratory science, multinational clinical trial management, and research leadership across Sub-Saharan Africa. I currently serve as Lead Clinical Laboratory Project Specialist at Xcene Research Africa, managing eleven clinical trial sites across Kenya, Ghana, and Nigeria.</p>
+        <a href="about.html" class="btn btn-outline-teal">Read My Full Story &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED RESEARCH ============ -->
+  <section class="bg-navy">
+    <div class="container">
+      <span class="section-label" data-animate>Featured Research</span>
+      <h2 class="section-heading on-dark" data-animate>Leading Science at the Frontier</h2>
+      <div class="grid-3" style="margin-top: 48px;" data-stagger>
+        <article class="research-card" data-animate>
+          <span class="card-tag">Principal Investigator</span>
+          <h3>APOL1 Kidney Genetics Study</h3>
+          <p>A national molecular epidemiological study on APOL1 kidney disease variants across Nigeria, conducted in collaboration with the Nigerian Centre for Disease Control (NCDC).</p>
+          <a href="research.html" class="card-link">View Project &rarr;</a>
+        </article>
+        <article class="research-card" data-animate>
+          <span class="card-tag gold">Doctoral Research</span>
+          <h3>PROTAC-mRNA Nanoparticle Platform</h3>
+          <p>A novel multi-component therapeutic system for permanent immune checkpoint degradation and dual-axis immune reinvigoration in ICI-resistant solid tumours.</p>
+          <a href="research.html" class="card-link">View Research &rarr;</a>
+        </article>
+        <article class="research-card" data-animate>
+          <span class="card-tag">Innovation</span>
+          <h3>Clinical Laboratory Project Management System (CLPMS)</h3>
+          <p>A bespoke software platform automating laboratory processes in multinational clinical trials — from participant scheduling to regulatory affairs and results management.</p>
+          <a href="research.html" class="card-link">View Project &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES PREVIEW ============ -->
+  <section class="bg-white">
+    <div class="container">
+      <span class="section-label" data-animate>Professional Services</span>
+      <h2 class="section-heading" data-animate>How I Can Help</h2>
+      <div class="grid-3" style="margin-top: 48px;" data-stagger>
+        <div class="service-tile card" data-animate>
+          <i class="fa-solid fa-flask"></i>
+          <h3>Clinical Research Project Management</h3>
+          <p>Expert guidance for CROs, pharmaceutical companies, and academic institutions on trial planning, execution, monitoring, and close-out.</p>
+        </div>
+        <div class="service-tile card" data-animate>
+          <i class="fa-solid fa-microscope"></i>
+          <h3>Laboratory Operations Management</h3>
+          <p>Strategic support for clinical laboratory setup, workflow design, quality management, and performance transformation.</p>
+        </div>
+        <div class="service-tile card" data-animate>
+          <i class="fa-solid fa-pen-nib"></i>
+          <h3>Scientific Writing &amp; Communication</h3>
+          <p>Professional writing for manuscripts, grant applications, SOPs, technical reports, and biomedical health content.</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:44px;" data-animate>
+        <a href="services.html" class="btn btn-outline-navy">View All 6 Services &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LATEST ARTICLE ============ -->
+  <section class="bg-off-white">
+    <div class="container">
+      <span class="section-label" data-animate>Latest Article</span>
+      <h2 class="section-heading" data-animate>From the Journal</h2>
+      <div class="featured-article" style="margin-top: 40px;" data-animate>
+        <div class="featured-article-visual">
+          <svg viewBox="0 0 200 200" fill="none" stroke="#0D9488" stroke-width="2" aria-hidden="true">
+            <circle cx="100" cy="100" r="70" opacity="0.35"></circle>
+            <path d="M40,100 Q70,40 100,100 T160,100" opacity="0.8"></path>
+            <path d="M40,100 Q70,160 100,100 T160,100" opacity="0.8"></path>
+            <circle cx="40" cy="100" r="5" fill="#0D9488" stroke="none"></circle>
+            <circle cx="100" cy="100" r="5" fill="#0D9488" stroke="none"></circle>
+            <circle cx="160" cy="100" r="5" fill="#0D9488" stroke="none"></circle>
+          </svg>
+        </div>
+        <div class="featured-article-content">
+          <div class="article-meta">
+            <span class="pill pill-teal">Clinical Research</span>
+            <span>July 2026</span>
+            <span>8 min read</span>
+          </div>
+          <h3>What I've Learned Managing Multinational Clinical Trials Across Three African Countries</h3>
+          <p>Managing clinical trial projects across Kenya, Ghana, and Nigeria simultaneously is not a task anyone hands you a manual for…</p>
+          <a href="article-1.html" class="btn btn-outline-teal">Read Article &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRIALWATCH AFRICA CTA ============ -->
+  <section class="bg-navy newsletter-cta">
+    <div class="container">
+      <span class="section-label" data-animate>Newsletter</span>
+      <h2 data-animate>TrialWatch Africa</h2>
+      <p class="nl-sub" data-animate>Tracking Clinical Trials, Biomedical Research &amp; Health Sciences Across Africa</p>
+      <p class="nl-body" data-animate>Each edition delivers curated insights, industry news, analysis of emerging research, and perspectives on clinical research management and leadership.</p>
+      <div class="cta-row" data-animate>
+        <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7456042179115827200" class="btn btn-teal" target="_blank" rel="noopener">Subscribe on LinkedIn &rarr;</a>
+        <a href="newsletter.html" class="btn btn-outline-white">Browse Past Editions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AFFILIATIONS TRUST BAR ============ -->
+  <section class="bg-white trust-bar">
+    <div class="container">
+      <div class="trust-badges" data-animate>
+        <span class="pill pill-ghost">HCPC (UK) — Registered Member</span>
+        <span class="pill pill-ghost">ESCMID — International Member</span>
+        <span class="pill pill-ghost">MLSCN — Associate Member</span>
+        <span class="pill pill-ghost">GCP &amp; GCLP Certified</span>
+        <span class="pill pill-ghost">Oxford COVID-19 Response Contributor</span>
+        <span class="pill pill-ghost">Impact Africa Summit Organiser</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo">Ridwan<span class="dot">·</span>Biomed</a>
+          <p class="footer-tagline">Biomedical Science. Clinical Research. African Health Leadership.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/ridwanullah-ojewale-msc-a11269115" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="newsletter.html">TrialWatch Africa</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:ojewaleridwan@gmail.com">ojewaleridwan@gmail.com</a></li>
+            <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/ridwanullah-ojewale-msc-a11269115" target="_blank" rel="noopener">linkedin.com/in/ridwanullah-ojewale</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> Lagos, Nigeria</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Ridwanullah Ojewale · RidwanBiomed · All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
